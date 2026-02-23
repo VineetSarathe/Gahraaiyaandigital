@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+html,
+body {
+  background-color: #fff7ed;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar hide but scroll allowed */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+* {
+  scrollbar-width: none;
+}
+
+
+html, body, #root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+@font-face {
+  font-family: 'Impact';
+  src: url('./assets/fonts/Impact.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ONLY real mobile devices */
+@media (pointer: coarse) {
+  .brand-bold-fix > span {
+    text-shadow: 0.6px 0 0 currentColor;
+  }
+}
